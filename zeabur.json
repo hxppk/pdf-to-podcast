@@ -1,0 +1,13 @@
+{
+  "name": "pdf-to-podcast",
+  "build": {
+    "type": "dockerfile"
+  },
+  "ports": [3000],
+  "env": {
+    "PORT": "3000",
+    "MAX_FILE_SIZE_MB": "5",
+    "MAX_CONCURRENT_TASKS": "3",
+    "RATE_LIMIT_MAX_REQUESTS": "5"
+  }
+}

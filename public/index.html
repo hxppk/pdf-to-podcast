@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF 转播客</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PDF 转播客</h1>
+      <p class="subtitle">将 PDF 文档转换为双人对话播客</p>
+    </header>
+
+    <main>
+      <!-- 上传区域 -->
+      <section id="upload-section" class="card">
+        <div id="drop-zone" class="drop-zone">
+          <div class="drop-zone-content">
+            <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+            <p>拖拽 PDF 文件到此处</p>
+            <p class="hint">或点击选择文件（最大 5MB，不超过 50 页）</p>
+          </div>
+          <input type="file" id="file-input" accept=".pdf" hidden>
+        </div>
+      </section>
+
+      <!-- 处理状态 -->
+      <section id="status-section" class="card hidden">
+        <h2>处理中...</h2>
+        <div class="file-info">
+          <span id="processing-file"></span>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div id="progress" class="progress"></div>
+          </div>
+          <div class="status-text">
+            <span id="status-text">等待处理</span>
+            <span id="eta-text"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 错误提示 -->
+      <section id="error-section" class="card hidden">
+        <div class="error-content">
+          <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="15" y1="9" x2="9" y2="15"/>
+            <line x1="9" y1="9" x2="15" y2="15"/>
+          </svg>
+          <p id="error-message"></p>
+          <button id="retry-btn" class="btn">重试</button>
+        </div>
+      </section>
+
+      <!-- 播客列表 -->
+      <section id="podcasts-section" class="card">
+        <h2>播客列表</h2>
+        <div id="podcasts-list" class="podcasts-list">
+          <p class="empty-hint">暂无播客，上传 PDF 开始生成</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 播放器 -->
+  <div id="player" class="player hidden">
+    <div class="player-info">
+      <span id="player-title">-</span>
+    </div>
+    <div class="player-controls">
+      <button id="play-btn" class="control-btn">
+        <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+          <polygon points="5 3 19 12 5 21 5 3"/>
+        </svg>
+        <svg class="pause-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+          <rect x="6" y="4" width="4" height="16"/>
+          <rect x="14" y="4" width="4" height="16"/>
+        </svg>
+      </button>
+      <div class="progress-wrapper">
+        <span id="current-time">0:00</span>
+        <input type="range" id="seek-bar" class="seek-bar" value="0" min="0" max="100">
+        <span id="duration">0:00</span>
+      </div>
+      <div class="volume-wrapper">
+        <button id="volume-btn" class="control-btn small">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+          </svg>
+        </button>
+        <input type="range" id="volume-bar" class="volume-bar" value="100" min="0" max="100">
+      </div>
+      <select id="speed-select" class="speed-select">
+        <option value="0.5">0.5x</option>
+        <option value="1" selected>1x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2x</option>
+      </select>
+      <a id="download-btn" class="control-btn small" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+      </a>
+    </div>
+    <audio id="audio" hidden></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

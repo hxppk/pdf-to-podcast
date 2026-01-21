@@ -1,0 +1,21 @@
+# Render 部署配置
+services:
+  - type: web
+    name: pdf-to-podcast
+    runtime: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MAX_FILE_SIZE_MB
+        value: 5
+      - key: MAX_CONCURRENT_TASKS
+        value: 3
+      - key: RATE_LIMIT_MAX_REQUESTS
+        value: 5
+    disk:
+      name: podcast-data
+      mountPath: /app/data
+      sizeGB: 1

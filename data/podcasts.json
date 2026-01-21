@@ -1,0 +1,86 @@
+[
+  {
+    "id": "5ba814c0-299a-4000-993f-931303250106",
+    "sourceFileName": "在小红书成为更好的人_三表龙门阵.pdf",
+    "title": "在小红书成为更好的人_三表龙门阵.pdf 的音频概览",
+    "generatedAt": 1768988412165,
+    "status": "completed",
+    "durationMs": 210531,
+    "fileSizeBytes": 1983476,
+    "scriptPreview": "```json [ { \"speaker\": \"A\", \"text\": \"哎，小李，最近看了篇文章挺有意思，讲小红书的，作者叫三表，你知道吧？\", \"emotion\": \"thoughtful\", \"style_prompt\": \"calm and conversational\" }, { \"speaker\": \"B\", \"text\": \"三表啊，知道知道！他写东西挺犀利的，这次讲小红书啥了？\",",
+    "audioPath": "data/audio/5ba814c0-299a-4000-993f-931303250106.mp3",
+    "scriptPath": "data/scripts/5ba814c0-299a-4000-993f-931303250106.json"
+  },
+  {
+    "id": "c99cdcc5-dfd2-4738-a2ee-56015c15d1a4",
+    "sourceFileName": "1768895842382-530735508.pdf",
+    "title": "1768895842382-530735508.pdf 的音频概览",
+    "generatedAt": 1768988063401,
+    "status": "completed",
+    "durationMs": 310411,
+    "fileSizeBytes": 2890868,
+    "scriptPreview": "```json [ { \"speaker\": \"A\", \"text\": \"哎，小李，跟你说个事儿，我最近看了篇文章，那个...关于 2026 年的，说是要出现大变化，挺有意思的。\", \"emotion\": \"thoughtful\", \"style_prompt\": \"speak slowly, like trying to remember something\" }, { \"speaker\": \"",
+    "audioPath": "data/audio/c99cdcc5-dfd2-4738-a2ee-56015c15d1a4.mp3",
+    "scriptPath": "data/scripts/c99cdcc5-dfd2-4738-a2ee-56015c15d1a4.json"
+  },
+  {
+    "id": "3fb841f2-f46e-4bbc-8f1b-2d80fdccac5c",
+    "sourceFileName": "商业大神Dan Koe最新一期作品：2026真正的分水岭，最值钱的不在是知识！_湫风l.pdf",
+    "title": "商业大神Dan Koe最新一期作品：2026真正的分水岭，最值钱的不在是知识！_湫风l.pdf 的音频概览",
+    "generatedAt": 1768896813940,
+    "status": "completed",
+    "durationMs": 310725,
+    "fileSizeBytes": 2915492,
+    "scriptPreview": "```json [ { \"speaker\": \"A\", \"text\": \"哎，小李，最近有没有觉得，那个...信息好像变得越来越不值钱了？\", \"emotion\": \"thoughtful\", \"style_prompt\": \"slow and pondering\" }, { \"speaker\": \"B\", \"text\": \"那可不，老王！现在网上啥资料找不到啊？感觉啥都能搜到，就是...搜到了也",
+    "audioPath": "data/audio/3fb841f2-f46e-4bbc-8f1b-2d80fdccac5c.mp3",
+    "scriptPath": "data/scripts/3fb841f2-f46e-4bbc-8f1b-2d80fdccac5c.json"
+  },
+  {
+    "id": "bf80c6e4-034d-4bb2-b801-eb3fc206b0c0",
+    "sourceFileName": "超越代表作Mem0！阿里&武大提出智能体记忆新范式Agentic Memory，_智猩猩AI.pdf",
+    "title": "超越代表作Mem0！阿里&武大提出智能体记忆新范式Agentic Memory，_智猩猩AI.pdf 的音频概览",
+    "generatedAt": 1768880142440,
+    "status": "completed",
+    "durationMs": 266405,
+    "fileSizeBytes": 2671172,
+    "scriptPreview": "```json [ { \"speaker\": \"A\", \"text\": \"哎，小李，最近看了篇阿里和武大合作的论文，讲 Agent 智能体记忆管理的，感觉挺有意思。\", \"emotion\": \"thoughtful\", \"style_prompt\": \"calm and informative\" }, { \"speaker\": \"B\", \"text\": \"哦？智能体记忆？现在大模型动不动就上下文窗",
+    "audioPath": "data/audio/bf80c6e4-034d-4bb2-b801-eb3fc206b0c0.mp3",
+    "scriptPath": "data/scripts/bf80c6e4-034d-4bb2-b801-eb3fc206b0c0.json"
+  },
+  {
+    "id": "edd7395f-ac6c-4f45-af1b-3db4b6413794",
+    "sourceFileName": "深度解析：Claude Code Cowork_浮之静.pdf",
+    "title": "深度解析：Claude Code Cowork_浮之静.pdf 的音频概览",
+    "generatedAt": 1768877798492,
+    "status": "completed",
+    "durationMs": 576731,
+    "fileSizeBytes": 5436476,
+    "scriptPreview": "欢迎回来，各位听众！这周我们又要一起“深潜”一份技术文档啦！今天的主角是Anthropic的“Cowork”，也就是Claude Code，一份有点神秘的AI工具。 准备好一起探索了吗？ 必须的！最近AI领域的新东西太多了，感觉每天都在错过一个亿。这个Cowork…听起来像是要让AI帮我打工？ 你这理解方向很对！不过更准确地说，是Anthropic想打造一个“Agentic Ecosystem”，",
+    "audioPath": "data/audio/edd7395f-ac6c-4f45-af1b-3db4b6413794.mp3",
+    "scriptPath": "data/scripts/edd7395f-ac6c-4f45-af1b-3db4b6413794.json"
+  },
+  {
+    "id": "741f53df-41ce-49a8-942c-fc7e7e4d0743",
+    "sourceFileName": "AI泡沫现在走到哪一步了？_阡陌齐汇 (1).pdf",
+    "title": "AI泡沫现在走到哪一步了？_阡陌齐汇 (1).pdf 的音频概览",
+    "generatedAt": 1768875630402,
+    "status": "completed",
+    "durationMs": 275211,
+    "fileSizeBytes": 2596124,
+    "scriptPreview": "哈喽大家好，欢迎收听今天的科技漫谈！我是小明。 大家好，我是小红。今天我们要聊聊一个最近火到爆炸的话题——人工智能，也就是AI。 没错，AI现在简直无处不在，感觉每个app都恨不得加上点AI功能。但我们真的了解AI吗？它会给我们的生活带来什么改变？今天我们就来好好聊聊。 说实话，一开始听到AI，我脑海里浮现的还是科幻电影里的机器人形象。但现在AI已经渗透到我们生活的方方面面，比如智能推荐、语音助手",
+    "audioPath": "data/audio/741f53df-41ce-49a8-942c-fc7e7e4d0743.mp3",
+    "scriptPath": "data/scripts/741f53df-41ce-49a8-942c-fc7e7e4d0743.json"
+  },
+  {
+    "id": "5546227f-e055-4904-9729-7c2147c5ce98",
+    "sourceFileName": "AIæ³¡æ²«ç°å¨èµ°å°åªä¸æ­¥äºï¼_é¡éé½æ± (1).pdf",
+    "title": "AIæ³¡æ²«ç°å¨èµ°å°åªä¸æ­¥äºï¼_é¡éé½æ± (1).pdf 的音频概览",
+    "generatedAt": 1768875125335,
+    "status": "completed",
+    "durationMs": 0,
+    "fileSizeBytes": 16095886,
+    "scriptPreview": "大家好，欢迎收听今天的科技漫谈，我是小明。 大家好，我是小红。今天我们来聊聊最近火遍全球的人工智能，也就是AI。 没错！AI 这几年发展真是太快了，感觉每天都有新突破。我记得小时候科幻电影里的场景，现在很多都实现了。 是啊，比如说语音助手，智能家居，还有各种各样的自动化工具，都离不开AI的支持。那今天我们就来深入探讨一下AI的发展历程、现状以及未来趋势，怎么样？ 好啊！那我们先从AI的历史开始说起",
+    "audioPath": "data/audio/5546227f-e055-4904-9729-7c2147c5ce98.mp3",
+    "scriptPath": "data/scripts/5546227f-e055-4904-9729-7c2147c5ce98.json"
+  }
+]
